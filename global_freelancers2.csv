@@ -1,0 +1,61 @@
+Row Labels,Count of freelancer_ID
+South Korea,68
+Canada,65
+Germany,52
+Australia,51
+Netherlands,51
+United Kingdom,50
+Mexico,50
+United States,49
+China,49
+Russia,47
+Argentina,47
+Grand Total,579
+,
+,
+,
+,
+,
+,
+,
+Row Labels,Average of hourly_rate (USD)
+AI,$52.61
+Blockchain Development,$50.11
+Cybersecurity,$54.37
+Data Analysis,$51.61
+DevOps,$53.97
+Graphic Design,$50.46
+Machine Learning,$52.36
+Mobile Apps,$51.51
+UI/UX Design,$53.25
+Web Development,$54.11
+Grand Total,$52.46
+,
+,
+,
+,
+,
+,
+,
+,
+Row Labels,Average of hourly_rate (USD)
+Beginner,50.56
+Experienced,50.21
+Expert,54.10
+Intermediate,51.66
+Grand Total,52.46
+,
+,
+,
+,
+,
+,
+,
+,
+,
+Row Labels,Sum of client_satisfaction
+Beginner,$84.53
+Experienced,$117.77
+Expert,$307.36
+Intermediate,$129.66
+Grand Total,$639.32
